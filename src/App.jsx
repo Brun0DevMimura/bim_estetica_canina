@@ -163,6 +163,8 @@ export default function App() {
           },
         })
       })
+
+      ScrollTrigger.refresh()
     }, wrapperRef)
 
     return () => {
