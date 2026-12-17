@@ -210,7 +210,7 @@ export default function App() {
           className="flex items-center gap-3 rounded-full bg-white/90 py-1.5 pl-2 pr-5 shadow-md backdrop-blur-md border border-[#FF4D8D]/20"
         >
           <img
-            src="/logo-bim.jpg"
+            src={`${import.meta.env.BASE_URL}logo-bim.jpg`}
             alt="BIM Estética Canina"
             className="h-10 w-10 rounded-full object-cover border border-[#FF4D8D]/30"
           />
@@ -480,7 +480,7 @@ export default function App() {
 
       <footer className="relative z-30 flex flex-col items-center justify-center gap-3 border-t border-[#FF4D8D]/15 px-6 py-10 text-center text-xs font-medium text-[#141416]/65 md:px-14">
         <img
-          src="/logo-bim.jpg"
+          src={`${import.meta.env.BASE_URL}logo-bim.jpg`}
           alt="BIM Estética Canina"
           className="h-14 w-14 rounded-full object-cover shadow-sm border border-[#FF4D8D]/25"
         />

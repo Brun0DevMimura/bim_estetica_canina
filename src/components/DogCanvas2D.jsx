@@ -2,9 +2,10 @@ import { useEffect, useRef } from 'react'
 import { scrollState } from '../store/scrollState'
 
 const TOTAL_FRAMES = 48
+const BASE = import.meta.env.BASE_URL
 const FRAME_URLS = Array.from({ length: TOTAL_FRAMES }, (_, i) => {
   const num = String(i + 1).padStart(3, '0')
-  return `/frames/shake/frame-${num}.webp?v=6`
+  return `${BASE}frames/shake/frame-${num}.webp?v=6`
 })
 
 function findNearestLoaded(images, targetIdx) {
