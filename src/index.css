@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-blush: #FFF5F8;
+    --bg-charcoal: #141416;
+    --accent-pink: #FF4D8D;
+    --accent-gold: #E8B86D;
+  }
+
+  html {
+    background-color: var(--bg-blush);
+    color: var(--bg-charcoal);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+    overflow-x: hidden;
+    overscroll-behavior-y: none;
+  }
+
+  a, button, input, select {
+    touch-action: manipulation;
+  }
+
+  section[id] {
+    scroll-margin-top: 88px;
+  }
+}
+
+.font-serif-editorial {
+  font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-cursive-bim {
+  font-family: 'Pacifico', cursive;
+}
+
+.bim-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 77, 141, 0.16);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease,
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .bim-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 77, 141, 0.45);
+    box-shadow: 0 22px 50px -18px rgba(255, 77, 141, 0.18);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
